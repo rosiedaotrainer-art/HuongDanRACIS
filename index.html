@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SOP ROLL-OUT KẾT NỐI VẬN HÀNH RACIS - HoanTT</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --navy: #1a237e;
+            --teal: #009688;
+            --orange: #FF9800;
+            --light-teal: #e0f2f1;
+            --light-orange: #fff3e0;
+            --light-navy: #e8eaf6;
+            --text-main: #333333;
+        }
+
+        @media print {
+            * {
+                -webkit-print-color-adjust: exact !important;
+                print-color-adjust: exact !important;
+            }
+            body { background-color: #ffffff; }
+            .page-break { page-break-before: always; }
+        }
+
+        body {
+            font-family: 'Oswald', sans-serif;
+            line-height: 1.65;
+            color: var(--text-main);
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 40px 20px;
+            background-color: #fcfcfc;
+        }
+
+        .header {
+            text-align: center;
+            border-bottom: 4px solid var(--navy);
+            padding-bottom: 20px;
+            margin-bottom: 30px;
+        }
+
+        h1 {
+            color: var(--navy);
+            font-size: 2.2em;
+            text-transform: uppercase;
+            margin-bottom: 5px;
+            letter-spacing: 1px;
+        }
+
+        .subtitle {
+            color: var(--teal);
+            font-size: 1.3em;
+            font-weight: 500;
+            margin-bottom: 15px;
+        }
+
+        .target-audience {
+            background-color: var(--navy);
+            color: white;
+            display: inline-block;
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-weight: 300;
+            font-size: 1.1em;
+        }
+
+        h3 {
+            color: var(--teal);
+            border-left: 5px solid var(--orange);
+            padding-left: 12px;
+            margin-top: 40px;
+            text-transform: uppercase;
+            font-size: 1.4em;
+            background-color: rgba(0, 150, 136, 0.05);
+            padding-top: 5px;
+            padding-bottom: 5px;
+        }
+
+        p, li {
+            font-family: 'Oswald', sans-serif;
+            font-size: 1.1em;
+            font-weight: 300;
+            margin-bottom: 12px;
+        }
+
+        strong, b { font-weight: 500; }
+        
+        .highlight-orange { color: var(--orange); font-weight: 600; }
+        .highlight-navy { color: var(--navy); font-weight: 600; }
+        .highlight-teal { color: var(--teal); font-weight: 600; }
+
+        .intro-text {
+            font-size: 1.15em;
+            text-align: justify;
+            padding: 15px;
+            border: 1px dashed var(--teal);
+            background-color: #ffffff;
+        }
+
+        ul { 
+            list-style-type: none; 
+            padding-left: 0;
+        }
+
+        ul > li {
+            position: relative;
+            padding-left: 20px;
+            margin-bottom: 15px;
+        }
+
+        ul > li:before {
+            content: "■";
+            color: var(--teal);
+            position: absolute;
+            left: 0;
+            top: 0;
+            font-size: 0.8em;
+        }
+
+        /* Khối Box định dạng */
+        .box-info {
+            background-color: var(--light-teal);
+            border-left: 5px solid var(--teal);
+            padding: 15px 20px;
+            margin: 20px 0;
+            border-radius: 0 8px 8px 0;
+        }
+
+        .box-warning {
+            background-color: var(--light-orange);
+            border-left: 5px solid var(--orange);
+            padding: 15px 20px;
+            margin: 20px 0;
+            border-radius: 0 8px 8px 0;
+        }
+
+        .box-alert {
+            background-color: var(--light-navy);
+            border-left: 5px solid var(--navy);
+            padding: 15px 20px;
+            margin: 20px 0;
+            border-radius: 0 8px 8px 0;
+        }
+
+        .checklist-item {
+            display: flex;
+            align-items: flex-start;
+            margin-bottom: 10px;
+        }
+        .checklist-item input {
+            margin-top: 6px;
+            margin-right: 15px;
+            transform: scale(1.3);
+        }
+
+        .form-box {
+            border: 2px solid var(--navy);
+            padding: 25px;
+            background-color: #ffffff;
+            margin-top: 20px;
+            border-radius: 8px;
+        }
+
+        .form-row {
+            margin-bottom: 15px;
+            border-bottom: 1px dotted #ccc;
+            padding-bottom: 5px;
+        }
+
+        .footer {
+            text-align: right;
+            margin-top: 60px;
+            padding-top: 20px;
+            border-top: 2px solid var(--navy);
+            font-weight: 600;
+            color: var(--navy);
+            font-size: 1.2em;
+        }
+
+        .slogan {
+            font-style: italic;
+            color: var(--orange);
+            font-weight: 400;
+            margin-bottom: 5px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="header">
+        <h1>TÀI LIỆU HƯỚNG DẪN THỰC THI SÂU HỆ THỐNG RACIS</h1>
+        <div class="subtitle">(SOP ROLL-OUT KẾT NỐI VẬN HÀNH)</div>
+        <div class="target-audience">Dành riêng cho: Cấp Quản lý / Trưởng bộ phận (HoanTT)</div>
+    </div>
+
+    <div class="intro-text">
+        <p>Hệ thống phân nhiệm RACIS được sinh ra không phải để tạo thêm giấy tờ hay chia rẽ ranh giới nội bộ, mà để <strong class="highlight-orange">đề cao sự phối hợp nhịp nhàng</strong>, bảo vệ tính chính danh của mỗi vị trí và xóa bỏ hoàn toàn vùng xám trách nhiệm. Dựa trên giá trị cốt lõi <strong>4T</strong>, hệ thống này đòi hỏi sự minh bạch tuyệt đối để các phòng ban khớp nối với nhau như những bánh răng hoàn hảo. Đây là cẩm nang cầm tay chỉ việc chi tiết nhất để anh/chị đưa RACIS vào huyết mạch phòng ban mình.</p>
+    </div>
+
+    <h3>PHẦN 1: GIẢI MÃ CHUYÊN SÂU 5 BIẾN SỐ R-A-C-I-S BẰNG NGÔN NGỮ THỰC CHIẾN</h3>
+    <p>Đừng giải thích lý thuyết, hãy dùng chính công việc của HoanTT để giải thích cho nhân viên hiểu họ đang đứng ở đâu và cần phối hợp với ai trong chuỗi giá trị:</p>
+    <ul>
+        <li><span class="highlight-navy">[A] - Accountable (Giải trình/Đứng mũi chịu sào):</span> <br>
+            <em>Bản chất:</em> Quyền lực lớn nhất, trách nhiệm cao nhất. Nếu việc hỏng, người mang chữ [A] bị trừ lương/khiển trách đầu tiên, không được đổ lỗi cho cấp dưới hay đối tác. Một việc CHỈ CÓ MỘT chữ [A].<br>
+            <em>Ví dụ tại HoanTT (Nghiệp vụ 13):</em> Quản trị tài sản thương hiệu. Trưởng phòng Marketing là [A]. Nếu logo công ty in sai màu trên bao bì, người đền tiền là Trưởng phòng Marketing, dù nhân viên Design là người làm sai.</li>
+        
+        <li><span class="highlight-navy">[R] - Responsible (Thực thi/Xắn tay áo):</span> <br>
+            <em>Bản chất:</em> Người trực tiếp thao tác, sản xuất ra kết quả. Một việc có thể có nhiều người cùng làm [R].<br>
+            <em>Ví dụ tại HoanTT (Nghiệp vụ 6):</em> Tư vấn đàm phán hợp đồng. Toàn bộ nhân viên Sales (Kênh GT, MT, Tổng thầu...) đều mang chữ [R] vì họ trực tiếp đi gặp khách và chốt deal.</li>
+        
+        <li><span class="highlight-navy">[C] - Consulted (Tham vấn/Quân sư - Điểm chạm phối hợp số 1):</span> <br>
+            <em>Bản chất:</em> Người PHẢI ĐƯỢC HỎI TRƯỚC khi quyết định. Họ là chốt chặn an toàn rủi ro. Sự phối hợp ở bước này quyết định tính hợp lệ của quy trình.<br>
+            <em>Ví dụ tại HoanTT (Nghiệp vụ 32):</em> Cung ứng làm [A/R] mua sắm, nhưng Kế toán là [C]. Cung ứng bắt buộc phải phối hợp hỏi Kế toán "Có đủ tiền không?" trước khi ký PO. Không hỏi mà ký, Cung ứng chịu trách nhiệm 100%. Đã hỏi mà Kế toán báo "Có" nhưng đến hạn không chuyển tiền, Kế toán liên đới.</li>
+        
+        <li><span class="highlight-navy">[I] - Informed (Nhận thông tin/Hóng biến - Điểm chạm phối hợp số 2):</span> <br>
+            <em>Bản chất:</em> Nhận kết quả SAU KHI việc đã xong để thông suốt luồng thông tin, làm tiếp quy trình của mình.<br>
+            <em>Ví dụ tại HoanTT (Nghiệp vụ 21):</em> HR chốt bảng lương [A], đẩy báo cáo [I] sang cho Kế toán để hạch toán. Kế toán nhận thông tin để làm việc, không can thiệp cách HR chấm công.</li>
+        
+        <li><span class="highlight-navy">[S] - Supportive (Hỗ trợ nguồn lực):</span> <br>
+            <em>Bản chất:</em> Cấp lính cứu hỏa, điều động nhân sự, công cụ khi có yêu cầu để bộ máy không bị tắc nghẽn.</li>
+    </ul>
+
+    <h3>PHẦN 2: LỘ TRÌNH TRIỂN KHAI NỘI BỘ (5 NGÀY VÀNG TẠO SỰ THAY ĐỔI)</h3>
+    <p>Anh/chị có đúng 5 ngày làm việc để chuyển hóa hệ thống này. Hãy tuân thủ nghiêm ngặt Timeline sau:</p>
+
+    <div class="box-info">
+        <strong class="highlight-teal">NGÀY 1 & 2: HỌP CASCADING NỘI BỘ PHÒNG (NỘI SOI CỤC BỘ)</strong><br>
+        • <em>Chuẩn bị:</em> Trưởng phòng in/mở file <code>[Tên Phòng]_HĐ.csv</code>.<br>
+        • <em>Khai mạc (10 phút):</em> Phổ biến tinh thần: "Công ty đang chuẩn hóa để phối hợp tốt hơn, việc của ai người nấy làm, lỗi của ai người nấy chịu. Bảng này sẽ làm căn cứ đánh giá KPI sắp tới."<br>
+        • <em>Giao việc (45 phút):</em> Đi qua từng dòng có chữ [R]. Chỉ đích danh: <em>"Dòng số 11: Đối soát thu hồi công nợ, Kế toán Công nợ chịu trách nhiệm [R] chính. Em có vướng mắc gì với luồng việc này không?"</em><br>
+        • <em>Chốt đầu ra:</em> 100% nhân sự trong phòng phải xác nhận là đã hiểu và nhận khối lượng chữ [R] của mình.
+    </div>
+
+    <div class="box-info">
+        <strong class="highlight-teal">NGÀY 3 & 4: HỌP CROSS-CHECK LIÊN PHÒNG BAN (ĐẢ THÔNG ĐIỂM NGHẼN & TẠO SỰ PHỐI HỢP)</strong><br>
+        Đây là bước cực kỳ quan trọng để quy trình chảy mượt. Trưởng phòng phải chủ động đi "đàm phán" với các phòng ban khác ở các điểm giao cắt [C] và [I].<br>
+        • <em>Cách làm:</em> Mở file <code>Tổng_RACIS.csv</code>. Tìm các ô mà phòng mình là [A] hoặc [R], dóng hàng ngang xem có phòng nào là [C] không.<br>
+        • <em>Hành động thực tế:</em> Trưởng phòng Vận hành gọi Trưởng phòng Cung ứng: <em>"Ở mục 33, tôi là [R] nhận đơn, anh là [C] check tồn kho. Để phối hợp nhịp nhàng, quy định là trong vòng 15 phút từ lúc tôi đẩy đơn lên, anh phải phản hồi có hàng hay không nhé!"</em> -> Hai bên tự chốt SLA với nhau.
+    </div>
+
+    <div class="box-info">
+        <strong class="highlight-teal">NGÀY 5: GỬI PHẢN HỒI VÀ CHỐT SỔ (LOCK SYSTEM)</strong><br>
+        • Tổng hợp các điểm bất hợp lý (nếu có) vào Mẫu phản hồi.<br>
+        • Gửi toàn bộ lên Ban Giám đốc và Ban Dự án. Qua 17h00 Ngày thứ 5, hệ thống sẽ tự động khóa thành "Luật".
+    </div>
+
+    <div class="page-break"></div>
+
+    <h3>PHẦN 3: GHI CHÚ QUAN TRỌNG - NHẬN DIỆN KHOẢNG TRỐNG VÀ ĐIỀU KIỆN THỰC THI</h3>
+    <p>Quá trình Roll-out 5 ngày tới chính là lúc các Trưởng phòng cùng "trám" lại các khoảng trống giữa lý thuyết và thực tiễn. Hãy rà soát kỹ 2 nhóm vấn đề sau:</p>
+
+    <div class="box-alert">
+        <strong class="highlight-navy">1. NHÓM 1: CÓ LÀM MÀ CHƯA CÓ TRONG RACIS (Các chức năng bị khuyết)</strong><br>
+        Trong quá trình rà soát, nếu phát hiện phòng ban đang gánh các đầu việc thực tế nhưng chưa được gọi tên trong file, Trưởng phòng cần ghi chú lại ngay để đề xuất bổ sung. Các mảng thường bị ẩn:<br>
+        • <em>Nghiên cứu & Phát triển (R&D):</em> Ai đang thực sự là người cầm chữ [A] chốt danh mục sản phẩm/combo mới tung ra thị trường?<br>
+        • <em>Kiểm soát chất lượng (QA/QC):</em> Ai đang làm [R] nghiệm thu vật lý hàng lỗi/hỏng khi nhập xuất kho?<br>
+        • <em>Xử lý khủng hoảng truyền thông/vận hành:</em> Khi xảy ra sự cố lớn, ai là [A] đứng ra chịu trách nhiệm giải trình với dư luận và nội bộ?<br>
+        • <em>Bảo hành & Dịch vụ kỹ thuật:</em> Khâu tiếp nhận có thể là CSKH, nhưng khâu thẩm định lỗi và sửa chữa thuộc về ai?
+    </div>
+
+    <div class="box-alert">
+        <strong class="highlight-navy">2. NHÓM 2: CÓ TRONG RACIS MÀ CHƯA LÀM (Điều kiện thực thi chưa sẵn sàng)</strong><br>
+        RACIS quy định rất hay, nhưng sẽ tắc nghẽn nếu thiếu các "chất bôi trơn" phối hợp sau:<br>
+        • <em>Thiếu SLA (Cam kết thời gian):</em> Tại các điểm chạm [C], nếu không có quy định "sau bao lâu phải trả lời", quy trình sẽ đình trệ. Bắt buộc các Trưởng phòng phải thỏa thuận SLA ngay trong Ngày 3 & 4.<br>
+        • <em>Chưa cập nhật Mô tả công việc (JD):</em> Việc phân lại chữ [A], [R] làm thay đổi trọng số công việc. <strong>Ghi chú:</strong> HR sẽ cần thu thập lại toàn bộ các file đã chốt để cập nhật JD mới làm căn cứ tính lương/thưởng hợp pháp.<br>
+        • <em>Hệ thống phần mềm (ERP/CRM) chưa Mapping:</em> Quy định là vậy nhưng trên phần mềm ai cũng click được. <strong>Ghi chú:</strong> Bộ phận IT sẽ căn cứ vào bảng RACIS Final này để phân lại quyền User. Ai không có chữ [R] sẽ bị khóa nút thao tác (chỉ được xem - Read Only nếu là [I]).
+    </div>
+
+    <h3>PHẦN 4: KỊCH BẢN XỬ LÝ SỰ KHÁNG CỰ CỦA NHÂN VIÊN (Q&A THỰC CHIẾN)</h3>
+    <ul>
+        <li><strong>Tình huống 1:</strong> Nhân viên kêu ca: <em>"Sao dạo này em bị giao nhiều chữ [R] thế, quy trình thêm rườm rà?"</em><br>
+        -> <strong class="highlight-teal">Đáp:</strong> <em>"Không phải thêm việc, mà hệ thống đang gọi tên chính xác những gì em vẫn đang làm. Việc gắn chữ [R] giúp thành quả của em được ghi nhận rõ ràng để tính KPI, không bị ai tranh công."</em></li>
+        
+        <li><strong>Tình huống 2:</strong> Mâu thuẫn phối hợp: <em>"Việc này trước giờ phòng mình tự quyết, sao bây giờ phải đi phối hợp hỏi [C] phòng khác?"</em><br>
+        -> <strong class="highlight-teal">Đáp:</strong> <em>"Để phòng ngừa rủi ro cho chính chúng ta. Nếu không hỏi họ, khi công ty thiệt hại tài chính, chúng ta phải đền 100%. Phối hợp với họ là để san sẻ trách nhiệm thẩm định chuyên môn."</em></li>
+        
+        <li><strong>Tình huống 3:</strong> Né tránh trách nhiệm: <em>"Việc này sếp làm chữ [A], lỡ sai sếp chịu, em làm [R] em cứ làm thôi."</em><br>
+        -> <strong class="highlight-teal">Đáp:</strong> <em>"Sếp chịu trách nhiệm giải trình [A] với Ban Giám đốc, nhưng sếp sẽ dùng quyền của người cầm chữ [A] để đánh giá KPI của em. Em làm [R] sai, em mất thưởng và chịu kỷ luật nội bộ."</em></li>
+    </ul>
+
+    <h3>PHẦN 5: CASE STUDY CỤ THỂ - BÀI HỌC TỪ SỰ PHỐI HỢP ĐÚNG/SAI</h3>
+    <div class="box-info">
+        <strong class="highlight-teal">🟢 CASE ĐÚNG CHUẨN: NGHIỆP VỤ 22 - ĐÁNH GIÁ HIỆU SUẤT KPI/OKR</strong><br>
+        • <em>Hiện tượng cũ:</em> Đến kỳ đánh giá, các phòng ban ngồi im đợi HR làm hết, HR giục nộp bảng điểm thì chậm trễ, sau đó cãi nhau về quỹ thưởng.<br>
+        • <em>Vận hành chuẩn RACIS:</em> Phòng HR giữ chữ [A/R] toàn luồng: Thiết kế biểu mẫu, quy định thời gian, tổng hợp kết quả. Trưởng tất cả các phòng ban mang chữ [R]: Bắt buộc tự đánh giá nhân sự của phòng mình và nộp lại đúng hạn.<br>
+        • <em>Kết quả phối hợp:</em> Trưởng phòng nào nộp trễ ([R] không hoàn thành), nhân viên phòng đó chậm lương. Mọi thứ vận hành tự động.
+    </div>
+
+    <div class="box-warning">
+        <strong class="highlight-orange">🔴 CASE SAI LỆCH VÀ CÁCH XỬ LÝ LẠI: NGHIỆP VỤ 7 - XỬ LÝ ĐƠN HÀNG</strong><br>
+        • <em>Tình huống vỡ trận:</em> Sales chốt khách, giục Vận hành giao ngay. Vận hành ra kho thì Cung ứng báo hết hàng. Sales chửi Vận hành, khách hủy đơn.<br>
+        • <em>Xử lý chiếu theo RACIS:</em> Sales là [A/R] việc chốt đơn nhưng đã bỏ qua bước phối hợp xin ý kiến [C] từ Kế toán (check nợ) và Cung ứng (check tồn). Lỗi 100% thuộc về Sales. Trưởng phòng Kinh doanh ([A]) phải chịu trách nhiệm giải trình.
+    </div>
+
+    <h3>PHẦN 6: CHECKLIST NHIỆM VỤ NGHIÊM NGẶT CỦA TRƯỞNG PHÒNG</h3>
+    <p>Hãy tick (✔) vào các ô dưới đây trước 17h00 ngày D+5 để đảm bảo anh/chị đã hoàn thành vai trò quản lý:</p>
+    <div class="checklist-item"><input type="checkbox"> 1. Tôi đã in/lưu trữ file <code>Tổng_RACIS</code> và <code>_HĐ</code> của phòng mình.</div>
+    <div class="checklist-item"><input type="checkbox"> 2. Tôi đã ghi nhận toàn bộ các hạng mục có gắn chữ [A] thuộc về cá nhân tôi và hiểu rõ rủi ro giải trình của chúng.</div>
+    <div class="checklist-item"><input type="checkbox"> 3. Đã tổ chức họp toàn bộ phòng ban, gán tên đích danh cho mọi chữ [R] trong file <code>_HĐ</code>. Không có dòng nào bị bỏ trống.</div>
+    <div class="checklist-item"><input type="checkbox"> 4. Đã liên hệ chốt phương thức phối hợp và SLA (cam kết thời gian) với các Trưởng phòng khác tại những giao điểm [C] và [I].</div>
+    <div class="checklist-item"><input type="checkbox"> 5. Đã rà soát các chức năng "Có làm mà chưa có" và "Có trong quy định mà chưa làm thực tế".</div>
+    <div class="checklist-item"><input type="checkbox"> 6. (Nếu có) Đã điền Mẫu đề xuất điều chỉnh RACIS và gửi về Ban Dự án.</div>
+
+    <div class="form-box">
+        <h4 style="text-align: center; color: var(--navy); margin-top: 0; font-size: 1.2em;">MẪU ĐỀ XUẤT ĐIỀU CHỈNH & BỔ SUNG RACIS (Gửi qua Email nếu có)</h4>
+        <div class="form-row"><strong>Tên Trưởng phòng đề xuất:</strong> ......................................................................................................................</div>
+        <div class="form-row"><strong>Dòng nghiệp vụ số (Hoặc đề xuất Nghiệp vụ mới):</strong> ..................................................................................</div>
+        <div class="form-row"><strong>Phân quyền/Tình trạng hiện tại (Đang sai / Đang khuyết / Thiếu SLA):</strong> ..............................................<br><br>.........................................................................................................................................................................</div>
+        <div class="form-row"><strong>Đề xuất đổi thành/Bổ sung thêm:</strong> ................................................................................................................<br><br>.........................................................................................................................................................................</div>
+        <div class="form-row" style="border-bottom: none;"><strong>Lý do cốt lõi:</strong> (Đảm bảo logic chuỗi giá trị, thiếu hụt nhân sự hay do luồng thông tin không khớp)<br><br>.........................................................................................................................................................................</div>
+    </div>
+
+    <p style="margin-top: 30px; text-align: justify;">Bản hướng dẫn này là bệ phóng để HoanTT thiết lập kỷ luật thực thi và sự phối hợp đỉnh cao. Đưa mọi thứ vào guồng quay tự động hóa, chúng ta sẽ có nhiều thời gian hơn để sáng tạo và cùng nhau bứt phá đúng tinh thần <em>"Together go beyond"</em>.</p>
+
+    <div class="footer">
+        <div class="slogan">"Together go beyond"</div>
+        CEO Build Talents | @ 2026
+    </div>
+
+</body>
+</html>
